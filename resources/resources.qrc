@@ -1,0 +1,7 @@
+<!DOCTYPE RCC><RCC version="1.0">
+<qresource prefix="/packages">
+    <file>./packages/postgresql.txt</file>
+    <file>./packages/wine.txt</file>
+    <file>./packages/slapd.txt</file>
+</qresource>
+</RCC>
